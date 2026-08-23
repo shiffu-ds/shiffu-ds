@@ -2,15 +2,34 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:0a3d62&height=180&section=header&text=Muhammad%20Shoaib&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20%7C%20AI%20Engineer&descAlignY=55&descSize=16" width="100%" alt="Muhammad Shoaib - Data Scientist & AI Engineer"/>
 
-<img src="https://komarev.com/ghpvc/?username=shiffu-ds&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
-<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shiffu-ds&theme=tokyonight&column=7&margin-w=8&margin-h=8" alt="shiffu-ds's trophies"/></a>
+<a href="https://github.com/shiffu-ds">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Turning+messy+data+into+decisions;Building+AI+and+ML+systems;Always+learning+and+shipping" alt="Typing SVG"/>
+</a>
 
 <br/>
 
+<img src="https://komarev.com/ghpvc/?username=shiffu-ds&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshiffu-ds&label=Public%20Repos&query=%24.public_repos&color=0e75b6&style=for-the-badge&logo=github&logoColor=white" alt="Public repo count"/>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshiffu-ds&label=Followers&query=%24.followers&color=0e75b6&style=for-the-badge&logo=github&logoColor=white" alt="Follower count"/>
 
+<a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shiffu-ds&theme=tokyonight&column=7&margin-w=8&margin-h=8" alt="shiffu-ds's trophies"/></a>
+
 </div>
+
+<br/>
+
+## 📑 Table of Contents
+
+- [About Me](#-about-me)
+- [Connect with Me](#-connect-with-me)
+- [Languages & Tools](#-languages--tools)
+- [GitHub Analytics](#-github-analytics)
+- [Contribution Streak](#-contribution-streak)
+- [Activity Graph](#-activity-graph)
+- [Commit Graph](#-commit-graph)
+- [Featured Projects](#-featured-projects)
+
+<br/>
 
 ## 🚀 About Me
 
@@ -18,19 +37,31 @@
 - 👯 Looking to collaborate on **CDS Agent**
 - 🤝 Looking for help with **Call Fraud Detection**
 - 💬 Ask me about **Data Science / AI Engineering**
-- 📫 Reach me at **mohd.shoaib.2903@gmail.com**
+- 📫 Reach me at [**mohd.shoaib.2903@gmail.com**](mailto:mohd.shoaib.2903@gmail.com)
 - ⚡ Fun fact: **I turn messy data into decisions**
+
+<br/>
 
 ## 🔗 Connect with Me
 
+<!--
+  Update these before publishing:
+  - LinkedIn  -> replace YOUR-LINKEDIN-USERNAME
+  - Instagram -> replace YOUR-INSTAGRAM-USERNAME
+  - Facebook  -> replace YOUR-FACEBOOK-USERNAME
+  - Topcoder  -> replace YOUR-TOPCODER-HANDLE (the old link pointed to member id 25000, which isn't you)
+-->
 <p align="left">
+<a href="mailto:mohd.shoaib.2903@gmail.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0e75b6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://facebook.com/YOUR-FACEBOOK-USERNAME" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Facebook-0e75b6?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 <a href="https://instagram.com/YOUR-INSTAGRAM-USERNAME" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-0e75b6?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://www.topcoder.com/members/25000" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Topcoder-0e75b6?style=for-the-badge&logo=topcoder&logoColor=white" alt="Topcoder"/></a>
+<a href="https://facebook.com/YOUR-FACEBOOK-USERNAME" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Facebook-0e75b6?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://www.topcoder.com/members/YOUR-TOPCODER-HANDLE" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Topcoder-0e75b6?style=for-the-badge&logo=topcoder&logoColor=white" alt="Topcoder"/></a>
 </p>
 
-## 🛠️ Languages & Tools
+<br/>
+
+## 🧰 Languages & Tools
 
 **Languages**
 
@@ -93,12 +124,16 @@
 <a href="https://zapier.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="36" height="36"/></a>
 </p>
 
+<br/>
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=shiffu-ds&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="shiffu-ds's GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiffu-ds&theme=tokyonight&hide_border=true&layout=compact" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiffu-ds&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Most used languages"/>
 </div>
+
+<br/>
 
 ## 🔥 Contribution Streak
 
@@ -106,11 +141,23 @@
 <img src="https://streak-stats.demolab.com/?user=shiffu-ds&theme=tokyonight&hide_border=true" alt="GitHub streak stats"/>
 </div>
 
-## 📈 Contribution Activity Graph
+<br/>
+
+## 📈 Activity Graph
 
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=shiffu-ds&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%"/>
 </div>
+
+<br/>
+
+## 📅 Commit Graph
+
+<div align="center">
+<img src="https://ghchart.rshah.org/0e75b6/shiffu-ds" alt="shiffu-ds's commit calendar" width="100%"/>
+</div>
+
+<br/>
 
 ## 📌 Featured Projects
 
@@ -118,6 +165,10 @@
 <a href="https://github.com/shiffu-ds/Network_Security_Project"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=shiffu-ds&repo=Network_Security_Project&theme=tokyonight&hide_border=true" alt="Network Security Project"/></a>
 <a href="https://github.com/shiffu-ds/Industry-level-projects"><img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=shiffu-ds&repo=Industry-level-projects&theme=tokyonight&hide_border=true" alt="Industry Level Projects"/></a>
 </div>
+
+<p align="center"><i>⭐ If any of these look interesting, a star helps other people find them too.</i></p>
+
+<br/>
 
 <div align="center">
 
