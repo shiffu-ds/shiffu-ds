@@ -151,14 +151,6 @@
 
 <br/>
 
-## 📅 Commit Graph
-
-<div align="center">
-<img src="https://ghchart.rshah.org/0e75b6/shiffu-ds" alt="shiffu-ds's commit calendar" width="100%"/>
-</div>
-
-<br/>
-
 ## 📌 Featured Projects
 
 <div align="center">
