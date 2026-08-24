@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:0a3d62&height=180&section=header&text=Muhammad%20Shoaib&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20%7C%20AI%20Engineer&descAlignY=55&descSize=16" width="100%" alt="Muhammad Shoaib - Data Scientist & AI Engineer"/>
+<img src="./assets/header-banner.svg" width="100%" alt="Muhammad Shoaib - Data Scientist & AI Engineer"/>
 
 <a href="https://github.com/shiffu-ds">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Turning+messy+data+into+decisions;Building+AI+and+ML+systems;Always+learning+and+shipping" alt="Typing SVG"/>
@@ -164,6 +164,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a3d62,100:0e75b6&height=100&section=footer" width="100%" alt=""/>
+<img src="./assets/footer-banner.svg" width="100%" alt=""/>
 
 </div>
