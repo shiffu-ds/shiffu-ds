@@ -38,12 +38,6 @@
     <td width="75%" align="center">
     </td>
     <td width="25%" align="center">
-      <h3>📌 GitHub Overview</h3>
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shiffu-ds&theme=tokyonight"
-        alt="GitHub Overview"
-        width="100%"
-      />
     </td>
   </tr>
 </table>
